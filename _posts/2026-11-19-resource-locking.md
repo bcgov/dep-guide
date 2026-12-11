@@ -45,7 +45,7 @@ Locks are refreshed as long as an editing session holds them. An active session 
 
 If you see a lock or save error, do not assume your changes were saved. Check the other session or contact the editor, then return to the area and try again after the lock is released. If the problem persists, contact your administrator.
 
-For more information, see [Edit an Engagement](/posts/edit-an-engagement/), [Edit a Survey](/posts/edit-a-survey/), and [Internationalization and Language Switching](/posts/18n-language-switching/).
+For more information, see [Engagement Authoring](/dep-guide/posts/authoring/), [Edit a Survey](/posts/edit-a-survey/), and [Internationalization and Language Switching](/dep-guide/posts/i18n-language-switching/).
 
 ## Resolving a conflict
 

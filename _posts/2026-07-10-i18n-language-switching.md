@@ -41,6 +41,8 @@ Click on a language in the list to switch to that language. The page will load t
 
 When authoring an engagement, you can choose which language you are editing. From the main Authoring overview tab, you can select the language you want to edit from the language dropdown menu in the top right corner of the tab. The currently selected language will be displayed in the dropdown menu, accompanied by a globe icon.
 
+For a complete walkthrough of the Authoring page and its sections, see [Engagement Authoring](/dep-guide/posts/authoring/).
+
 ![The language switcher dropdown menu on the Authoring overview tab](/assets/UserGuideImages/Images/language-switching/authoring-switcher-location-authoring-tab.png){: .light .shadow .rounded-10}
 
 Clicking on the language dropdown menu will display a list of available languages for that engagement. The currently selected language will be highlighted in the list.

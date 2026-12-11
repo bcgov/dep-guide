@@ -8,6 +8,8 @@ pin: true
 
 The **Engagement Files** tab in the admin view allows you to manage the files that are currently associated with a given engagement.
 
+To replace a hero image, use the engagement's **Hero Banner** authoring section. See [Edit an Engagement Hero Banner](/dep-guide/posts/edit-hero-banner/).
+
 ![Files Tab](/assets/UserGuideImages/Images/engagement-files/engagement-files-area.png){: .light .shadow .rounded-10}
 
 ## Overview
