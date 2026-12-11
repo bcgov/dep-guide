@@ -33,7 +33,6 @@ The **Engagement State Content Variants** section lets you set banner content th
 - **“Closed” (Results Pending) State Message Text:** Optionally add a message for a closed engagement, such as asking visitors to return later for results. The message can be up to 150 characters.
 - **“View Results” State Primary CTA:** Optionally enter button text (up to 20 characters) and choose an in-page section or external URL for the results link.
 
-<!-- Screenshot to gather: the Engagement State Content Variants form. Annotate the Upcoming and Closed message editors and their 150-character limits, plus the Open and View Results CTA text, link-type choices, and destination fields. -->
 ![Engagement State Content Variants form](/assets/UserGuideImages/Images/engagement-authoring/authoring-banner-form-2.png){: .light .shadow .rounded-10}
 
 Select **Save Section** in the bottom navigation to save your changes. Select **Preview** to open the engagement preview and check how the banner appears in context.
