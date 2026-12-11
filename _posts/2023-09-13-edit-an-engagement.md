@@ -15,3 +15,5 @@ To edit an existing engagement, click Engagements on the left-side menu to go to
 Alternatively, you can edit your engagement from the [Preview Engagement](/dep-guide/posts/preview-engagement/) page by clicking the _Edit Engagement_ button in the yellow banner on the top of the page.
 
 ![Preview screen](/assets/UserGuideImages/Images/edit-an-engagement/edit-an-engagement-image-of-the-engagement-preview-screen-with-edit-button.png){: .light .w-75 .shadow .rounded-10}
+
+To edit public-facing sections such as the hero banner, select the engagement's **Authoring** tab. See [Engagement Authoring](/dep-guide/posts/authoring/).

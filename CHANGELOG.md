@@ -1,3 +1,9 @@
+## December 10, 2026
+- **Feature** Added entries for engagement authoring + hero banner -  [DEP-306](https://citz-gdx.atlassian.net/browse/DEP-306)
+  - Added a hub page about engagement authoring
+    - Updated some links to point to engagement authoring pages instead of the old flow that no longer exists
+  - Added a more detailed page about authoring the hero banner
+
 ## November 23, 2026
 - **Feature** Added resource locking documentation - [DEP-360](https://citz-gdx.atlassian.net/browse/DEP-360), [DEP-364](https://citz-gdx.atlassian.net/browse/DEP-364)
   - Added new page detailing how to use the resource locking feature, which allows users to lock resources to prevent concurrent edits. Added screenshots showing the conflict dialogs and integration of the lock system into the editing interfaces.
